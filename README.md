@@ -245,3 +245,7 @@ The GitHub Actions validation workflow uses Python 3.11, installs FFmpeg, provis
 Copyright © 2026 **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 The original RelayMind Core code and documentation are released under the MIT License; see [LICENSE](LICENSE). Third-party models, runtimes, libraries, APIs, and media services retain their own licenses and terms. In particular, the Qwen model and llama.cpp runtime are distributed under their respective upstream licenses.
+
+---
+
+**Ownership certificate:** [ZOP-2026-030](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-030) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
